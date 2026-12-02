@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Marquis!</title>
+    
+    <style>
+       
+        @import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Barrio&family=Bigelow+Rules&family=Birthstone&family=Emilys+Candy&family=Finger+Paint&family=Griffy&family=Henny+Penny&family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+        body {
+            background-color: #5d4b70;
+            font-family: "Bigelow Rules", serif;
+
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .all {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:auto;
+        }
+
+        .start {
+           
+            background-color: #3a1f59;
+            padding:20px 40px 20px 40px;
+            border: 3px solid #793b3b;
+            border-radius: 20px;
+        }
+
+        .start:hover {
+
+            scale:1.05;
+            background-color: #552e81;
+        }
+
+        .marquis {
+            position:static;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            top: 0
+        }
+
+        .marquis img:hover {
+            scale:1.02;
+            rotate:2deg;
+        }
+
+        .marquis img {
+            max-width: 300px;
+        }
+
+        .explanation {
+            text-align: center;
+              font-family: "Barrio", system-ui;
+
+        }
+
+        #what {
+            border: 2px solid #793b3b; 
+            border-radius: 20px;
+            background-color: #3a1f59;
+            color: #a09f9f;
+            padding:40px;
+        }
+
+         .title {
+            position: static;
+            text-align: center;
+            translate: 0 0;
+            font-size: 30px;
+        }
+
+        a {
+              font-family: "Barrio", system-ui;
+            color: #a09f9f;
+            font-size: 20px;
+        }
+
+
+    
+    </style>
+
+    </head>
+
+    <body>
+
+        <div class="title">
+            <h1>
+                Marquis's Game: Solve the Riddle!
+            </h1>
+        </div>
+
+        <div class="marquis">
+
+            <a href="https://characterhub.com/character/marquis-sSukGEks?v=1" target="_blank">
+                <img src="../clownimg/marquist.png">
+            </a>
+
+        </div>
+
+        <div class="all">
+
+        <div class="explanation">
+
+            <p id="what">
+                This game is a riddle escape room!
+                <br>
+                <strong>Task:</strong> Successfully solve each riddle to advance to the next room!
+            </p>
+            <br>
+             <button class="start">
+                <a href="../marquis//guess.html">
+                    Start!!!
+                </a>
+            </button>
+
+        </div>
+
+        <!-- <div class="go">
+
+            <button class="start">
+                <a href="../marquis/flappy.html">
+                    Start!!!
+                </a>
+            </button>
+
+        </div> -->
+
+        </div>
+        
+    </body>
+
+    <!-- https://stackoverflow.com/questions/2861247/center-aligning-a-fixed-position-div -->
+
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Riddle 2</title>
+        <style>
+             @import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Barrio&family=Bigelow+Rules&family=Birthstone&family=Emilys+Candy&family=Finger+Paint&family=Griffy&family=Henny+Penny&family=Pixelify+Sans:wght@400..700&display=swap');
+
+            body {
+            background-color: #5d4b70;
+            font-family: "Barrio", system-ui;
+            font-size: 40px;
+
+            }
+            .quiz {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            h2 {
+                text-align: center;
+                font-family: "Bigelow Rules", serif;
+                font-size: 100px;
+            }
+
+
+            label, input {
+            font-family: "Barrio", system-ui;
+
+            }
+
+            input {
+                border: solid 3px orange;
+                border-radius: 20px;
+                margin: 20px;
+                font-size: 40px;
+            }
+
+            button {
+                padding: 20px;
+                background-color: rgb(62, 27, 94);
+                border: dotted 4px rgb(140, 124, 59);
+                border-radius: 20px;
+                color:antiquewhite;
+                font-family: "Barrio", system-ui;
+                font-size: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+
+            }
+
+          
+
+        </style>
+    </head>
+
+    <body>
+        <h2>Question 2</h2>
+        <div class="quiz">
+
+        <form action="" name="q1" onsubmit="">
+            <label for="question">What goes up, but never comes down?</label><br>
+            <input type="text" id="question" name="question1" placeholder="Answer here!"><br>
+            
+           <br>
+            <!-- <button type="button">hint</button> -->
+             <input type="button" value="Check" onClick="checkAnswers()">
+        </form>
+        
+
+        </div>
+
+
+        <script>
+
+        function checkAnswers(){
+        Your_answer = document.querySelector('[name="question1"]').value
+        Marquis_answer = ["age", "Age", "Your Age", "Your age", "your age", "Ages", "ages"]
+
+        if (Your_answer.length === 0 || Marquis_answer.length === 0) {
+            alert("You must enter an answer to continue...");
+            return false;
+        }
+
+        if (Marquis_answer.includes(Your_answer)) {
+            alert("CONGRATULATIONS! Your answer is correct! You have advanced to the next level.");
+            document.body.innerHTML += '<button onclick="window.location.href = \'guess3.html\';">Next Riddle</button>'
+
+        } else {
+            alert("Wrong answer, please, keep trying...");
+        }
+
+        }
+
+
+        </script>
+    
+    </body>
+
+    <!-- https://www.youtube.com/watch?v=pN5Bxjte22s&list=PLpwngcHZlPadAbdD_sFE_moH6RjgaTFCw&index=8 -->
+    <!-- https://www.w3schools.com/html/html_forms.asp -->
+    <!-- https://stackoverflow.com/questions/61972766/how-to-check-if-an-entered-answer-is-correct-with-html-code -->
+    <!-- https://stackoverflow.com/questions/1878264/how-do-i-make-an-html-button-not-reload-the-page -->
+    <!-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes -->
+</html>
+

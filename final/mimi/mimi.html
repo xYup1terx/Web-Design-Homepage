@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Mimi!</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Emilys+Candy&family=Finger+Paint&family=Pixelify+Sans:wght@400..700&display=swap');
+
+        body {
+            background-color: #d8d186;
+            font-family: "Emilys Candy", serif;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .all {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:auto;
+        }
+
+        .start {
+           
+            background-color: pink;
+            padding:20px 40px 20px 40px;
+            border: 5px solid black;
+            border-radius: 20px;
+        }
+
+        .start:hover {
+
+            scale:1.05;
+            background-color: rgb(251, 222, 226);
+        }
+
+        .mimi {
+            position:static;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            top: 0
+        }
+
+        .mimi img:hover {
+            scale:1.02;
+            rotate:2deg;
+        }
+
+        .mimi img {
+            max-width: 350px;
+        }
+
+        .explanation {
+            text-align: center;
+        }
+
+        #what {
+            border: 2px solid black; 
+            border-radius: 20px;
+            background-color: #d2d2d2;
+            padding:40px;
+        }
+
+         .title {
+            position: static;
+            text-align: center;
+            translate: 0 0;
+        }
+
+        a {
+            font-family: "Emilys Candy", serif;
+            color: black;
+            font-size: 20px;
+        }
+
+
+    
+    </style>
+
+    </head>
+
+    <body>
+
+        <div class="title">
+            <h1>
+                Mimi's Game: Flappy Bird
+            </h1>
+        </div>
+
+        <div class="mimi">
+
+            <a href="https://characterhub.com/character/mimi-udO9MnJ6?v=1" target="_blank">
+                <img src="../clownimg/Mimit.png">
+            </a>
+
+        </div>
+
+        <div class="all">
+
+        <div class="explanation">
+
+            <p id="what">
+                <strong>
+                    Help Mimi fly away: 
+                </strong>
+               Use the spacebar to jump and make it to the other side without hitting an obstacle!
+            </p>
+            <br>
+             <button class="start">
+                <a href="../mimi/flappy.html">
+                    Start!!!
+                </a>
+            </button>
+
+        </div>
+
+        <!-- <div class="go">
+
+            <button class="start">
+                <a href="../mimi/flappy.html">
+                    Start!!!
+                </a>
+            </button>
+
+        </div> -->
+
+        </div>
+        
+    </body>
+
+    <!-- https://stackoverflow.com/questions/2861247/center-aligning-a-fixed-position-div -->
+
+</html>

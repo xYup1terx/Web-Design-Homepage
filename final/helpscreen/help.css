@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Emilys+Candy&family=Finger+Paint&family=Henny+Penny&family=Pixelify+Sans:wght@400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background-color: #971e1e;
+    background-image: url(../clownimg/rainbowbg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+     font-family: "Henny Penny", system-ui;
+     font-size: 3vh;
+}
+
+.select {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 70vh;
+    text-align: center;
+
+}
+
+.title {
+    position: static;
+    text-align: center;
+    translate: 0 0;
+}
+
+.clownie {
+    border: 5px solid #971e1e ;
+    border-radius: 20px;
+}
+
+a {
+    color: black;
+}
+a:hover {
+    scale: 1.05;
+    color: yellow;
+}
+
+@media screen and (max-width:992px) {
+    body {
+        background-size:cover;
+        height:250vh;
+    }
+            .select {
+                flex-direction: column;
+
+            }
+        }

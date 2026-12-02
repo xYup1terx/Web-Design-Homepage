@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Grab n go!</title>
+        <style>
+         @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Emilys+Candy&family=Finger+Paint&family=Pixelify+Sans:wght@400..700&display=swap');
+        body {
+            background-color: #426e47;
+            font-family: "Finger Paint", sans-serif;
+        }
+
+                .sus {
+      display:none;
+      position:fixed;
+      animation: bye 2s forwards; 
+      z-index: 999;
+    }
+
+    @keyframes bye {
+      0% {
+        opacity: 100;
+      }
+      
+      100% {
+        opacity: 0%;
+      }
+    }
+
+    .bowl {
+      position: absolute;
+      bottom:0px;
+      right:500px;
+      z-index: -1;
+    }
+
+    .candy2 {
+      position:absolute;
+      z-index: 2;
+    }
+
+    button {
+      position: absolute;
+      right:200px;
+      bottom:170px;
+        padding:20px;
+        padding-left:60px;
+        padding-right:60px;
+        border-radius: 20px;
+        border: solid black 4px;
+        background-color:#d8d8d8;
+        font-family: "Emilys Candy", serif;
+     }
+
+  a {
+    font-family: "Finger Paint", sans-serif;
+    font-size: 20px;
+
+  }
+
+  .goal {
+    position: absolute;
+    left:60px;
+    bottom:150px;
+  }
+
+  /* .treat {
+    animation: move 2s infinite linear cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  } */
+
+  .treat:hover {
+    scale: 1.05;
+  }
+
+  /* @keyframes move {
+    0% {
+        
+    }
+    100% {
+        transform: translateX(5px);
+    }
+  } */
+
+
+
+    /* 
+    https://stackoverflow.com/questions/12991164/maintaining-the-final-state-at-end-of-a-css-animation
+     */
+        </style>
+    </head>
+
+    <body>
+         <button>
+        <a href="../helpscreen/help.html">All done!</a>
+    </button>
+
+        <div class="candy">
+            <img src="../clownimg/Surpriseball.gif" width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Surpriseball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            </div>
+
+            <div class="candy2">
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif" width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Evilball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Redball.gif"  width="200px" class="treat good" data-img="img/dashiesus.png"> 
+            <img src="../clownimg/Surpriseball.gif"  width="200px" class="treat bad" data-img="img/dashiesus.png"> 
+            </div>
+
+            <div>
+            <img src="../clownimg/bagblink.GIF"  width="600px" class="bowl"> 
+            </div>
+            
+            <img src="milo bad.png" class="sus" width = "850px">
+
+            <script src="jquery-4.0.0.min.js"></script>
+            <script src="jquery-ui.min.js"></script>
+        
+        <script>
+            $( function() {
+
+                $( ".bad" ).draggable({ revert: "valid" });
+                $( ".good" ).draggable({ revert: "invalid" });
+
+ 
+                 $( ".bowl" ).droppable({
+            
+                 drop: function( event, ui ) {
+
+                 if ( ui.draggable.hasClass( "bad" ) ) {
+                
+                $( ".sus" ).css( "display", "block" );
+                $( ".sus" )[0].offsetWidth;
+
+                $( ".sus" ).one( "animationend", function() {
+                $( ".sus" ).css( "display", "none" );
+
+                    });
+
+                    } else {
+                        ui.draggable.fadeOut(300);
+                    }
+
+                    }
+        });
+
+        });
+        </script>
+
+    </body>
+
+</html>
+
